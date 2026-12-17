@@ -39,7 +39,7 @@ I enjoy making LLMs both capable and practical, from fine-tuning to real-world a
 | 2024.08 | Grand Prize | Inha AI Challenge (Korean Economic QA) | 🥇 |
 
 **Certificaations:**
-- ADsP (Advanced Data Semi-Professional) (MAR. 2026)
+- ADsP (Advanced Data Semi-Professional) (Mar. 2026)
 - LG Aimers Data Intelligence 6th Program (Feb. 2025)
 
 
@@ -66,7 +66,7 @@ I enjoy making LLMs both capable and practical, from fine-tuning to real-world a
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
 **Tools**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=openssh&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 
 ## 📫 Contact
